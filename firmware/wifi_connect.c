@@ -97,6 +97,4 @@ void wifi_connection(const char* ssid, const char* pass) {
         ESP_LOGE(TAG, "WiFi connection timed out");
     }
 
-    // Clean up event group if needed
-    // vEventGroupDelete(wifi_event_group); // Optional
 }
